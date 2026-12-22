@@ -1,6 +1,8 @@
 # 己見室文章知識庫
 
-[![己見室文章知識庫，SEO 補帖](cover.png)](https://jikensitu.com/)
+<p align="center">
+  <a href="https://jikensitu.com/"><img src="cover.png" width="320" alt="己見室拿著放大鏡查閱程式、搜尋與行銷知識"></a>
+</p>
 
 [己見室官網](https://jikensitu.com/) · [日本語サイト](https://jikensitu.com/ja/) · [跨領域 Skill](skills/jikensitu-knowledge/SKILL.md) · [下載完整知識庫](https://github.com/jikensitu0814/jikensitu-seo-skills/archive/refs/heads/main.zip)
 
@@ -25,7 +27,7 @@
 
 先看商品的回購週期。以同一基準日算出距離上次消費的天數，再比較購買次數與消費金額。原本每月回購的顧客和一年才買一次的顧客，即使半年都沒下單，也值得分開測試。
 
-[會員分群判斷方式](skills/jikensitu-marketing/references/strategy.md) · [RFM 計算與範例](skills/jikensitu-marketing/articles/zh/6123.md)
+[會員分群判斷方式](skills/jikensitu-marketing/references/strategy.md) · [RFM 計算與範例](skills/jikensitu-marketing/articles/zh/RFM-會員分群與行銷應用.md)
 
 ### SEO｜新文章沒出現在搜尋結果，該先改標題嗎？
 
@@ -37,7 +39,7 @@
 
 先印出斷詞結果，再檢查停用詞與向量器的分詞設定。如果單字有保留價值，核對預設規則是否已將它排除。用三份短文件比對詞彙表，最後再套到完整文章。
 
-[Python 與 API](skills/jikensitu-programming/references/python.md) · [斷詞、公式及 Python 範例](skills/jikensitu-programming/articles/zh/6135.md)
+[Python 與 API](skills/jikensitu-programming/references/python.md) · [斷詞、公式及 Python 範例](skills/jikensitu-programming/articles/zh/TF-IDF-與-Python-中文關鍵詞提取.md)
 
 ## 讓 AI 使用
 
@@ -45,7 +47,7 @@
 
 - SKILL.md 負責選擇資料、安排判斷順序與回答格式。
 - references 放 17 份任務指南，列出判斷條件與適用文章。跨領域入口另外保留[原有文章連結分析](skills/jikensitu-knowledge/references/example.md)。
-- articles 依 zh、ja 分開保存 Markdown 正文。檔名沿用官網文章 ID，標題變更時仍可定位。
+- articles 依 zh、ja 分開保存 Markdown 正文。檔名依文章主題命名，例如 [5W1H分析法](skills/jikensitu-marketing/articles/ja/5W1H分析法.md)。
 
 可以直接這樣問 AI：
 
