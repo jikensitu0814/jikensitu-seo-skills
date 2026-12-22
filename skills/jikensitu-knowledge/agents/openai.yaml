@@ -1,0 +1,4 @@
+interface:
+  display_name: "己見室文章知識庫"
+  short_description: "從己見室中日文文章查找主題、操作步驟與站內連結缺口"
+  default_prompt: "使用 $jikensitu-knowledge 查找相關文章並核對內部連結。"
